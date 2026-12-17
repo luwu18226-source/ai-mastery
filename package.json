@@ -1,0 +1,11 @@
+{
+  "name": "ai-mastery-three-rounds",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Revised AI course practice with 167 objective items, 50 written prompts and 49 unique full-form cards",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node tests/verify.cjs"
+  }
+}
